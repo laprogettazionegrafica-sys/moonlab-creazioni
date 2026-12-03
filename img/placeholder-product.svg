@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-label="Foto in arrivo">
+  <rect width="1200" height="1500" fill="#F3EFEA"/>
+  <rect x="60" y="60" width="1080" height="1380" rx="48" fill="#FAF8F5" stroke="#E6DDD0" stroke-width="6"/>
+  <circle cx="600" cy="670" r="90" fill="none" stroke="#8A6A2C" stroke-width="6"/>
+  <path d="M565 670h70M600 635v70" stroke="#8A6A2C" stroke-width="6" stroke-linecap="round"/>
+  <text x="600" y="830" text-anchor="middle" fill="#2C2926" font-family="Georgia, serif" font-size="44" font-weight="600">Foto in arrivo</text>
+  <text x="600" y="885" text-anchor="middle" fill="#5C5855" font-family="Arial, sans-serif" font-size="24">MoonLab Creazioni</text>
+</svg>

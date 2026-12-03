@@ -1,0 +1,308 @@
+{
+  "categories": [
+    {
+      "id": "sposi",
+      "label": "Sposi & Eventi",
+      "description": "Kimono sposa, cofanetti regalo con dedica, grucce personalizzate e wedding box."
+    },
+    {
+      "id": "bimbi",
+      "label": "Nascita & Bimbi",
+      "description": "Body neonato taglia unica con frasi, cappellini personalizzati e sacchetti primo cambio."
+    },
+    {
+      "id": "natale",
+      "label": "Natale & Feste",
+      "description": "Sfere natalizie in velluto rosso personalizzate con nome o dedica."
+    }
+  ],
+  "products": [
+    {
+      "id": "kimono-sposa",
+      "sku": "ML-SPO-001",
+      "slug": "kimono-sposa",
+      "title": "Kimono Sposa",
+      "category": "sposi",
+      "categoryLabel": "Sposi & Eventi",
+      "badge": "Su ordinazione • Tempi su WhatsApp",
+      "price": 29.90,
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/PreOrder",
+      "fabricComposition": "<!-- TODO: inserire composizione tessuto esatta (es. 100% poliestere effetto raso) -->",
+      "specNote": "Modello con scollo a V, tasche laterali e cintura • Taglie S–XXL",
+      "textFieldLabel": "Scritta sul retro del Kimono Sposa",
+      "placeholderText": "Es. Sposa / Bride / Giulia",
+      "variantLabel": "Taglia Kimono Sposa",
+      "hasKimonoSizeGuide": true,
+      "hasInnerDedication": false,
+      "defaultVinylName": "Oro Lucido",
+      "description": "Kimono Sposa con scollo a V, tasche laterali e cintura, personalizzato sul retro con scritta in vinile termoadesivo. Adatto alla preparazione del matrimonio e ai momenti dedicati alla sposa.",
+      "variants": [
+        "Taglia S (Petto 108 cm • Lunghezza capo 86 cm)",
+        "Taglia M (Petto 114 cm • Lunghezza capo 87 cm)",
+        "Taglia L (Petto 118 cm • Lunghezza capo 88 cm)",
+        "Taglia XL (Petto 124 cm • Lunghezza capo 89 cm)",
+        "Taglia XXL (Petto 134 cm • Lunghezza capo 90 cm)"
+      ],
+      "gallery": [
+        {
+          "src": "/img/kimono-sposa.jpg",
+          "webpSrc": "/img/kimono-sposa.webp",
+          "width": 1200,
+          "height": 1500,
+          "alt": "Kimono Sposa chiaro con cintura annodata e scritta dorata sul retro"
+        }
+      ],
+      "fallbackImage": "/img/placeholder-product.svg"
+    },
+    {
+      "id": "box-sposa-kimono-dedica",
+      "sku": "ML-SPO-002",
+      "slug": "box-sposa-kimono-dedica",
+      "title": "Box Sposa con Kimono & Dedica",
+      "category": "sposi",
+      "categoryLabel": "Sposi & Eventi",
+      "badge": "Su ordinazione • Tempi su WhatsApp",
+      "price": 39.90,
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/PreOrder",
+      "fabricComposition": "<!-- TODO: inserire composizione scatola e kimono -->",
+      "specNote": "Scatola rigida con fiocco + Kimono con tasche e cintura + Biglietto dedica",
+      "textFieldLabel": "Nome o scritta sul coperchio della Box Sposa",
+      "placeholderText": "Es. Giulia • La Sposa",
+      "variantLabel": "Taglia Kimono Sposa inclusa",
+      "hasKimonoSizeGuide": true,
+      "hasInnerDedication": true,
+      "defaultVinylName": "Oro Lucido",
+      "description": "Scatola rigida con fiocco personalizzata sul coperchio con scritta in vinile termoadesivo, completa di Kimono Sposa con tasche e cintura e biglietto con dedica interna.",
+      "variants": [
+        "Taglia S (Petto 108 cm • Lunghezza capo 86 cm)",
+        "Taglia M (Petto 114 cm • Lunghezza capo 87 cm)",
+        "Taglia L (Petto 118 cm • Lunghezza capo 88 cm)",
+        "Taglia XL (Petto 124 cm • Lunghezza capo 89 cm)",
+        "Taglia XXL (Petto 134 cm • Lunghezza capo 90 cm)"
+      ],
+      "gallery": [
+        {
+          "src": "/img/box-sposa-kimono.jpg",
+          "webpSrc": "/img/box-sposa-kimono.webp",
+          "width": 1200,
+          "height": 1500,
+          "alt": "Scatola regalo rigida con scritta Giulia La Sposa, kimono piegato e biglietto con dedica"
+        }
+      ],
+      "fallbackImage": "/img/placeholder-product.svg"
+    },
+    {
+      "id": "gruccia-legno-personalizzata",
+      "sku": "ML-SPO-003",
+      "slug": "gruccia-legno-personalizzata",
+      "title": "Gruccia in Legno Personalizzata",
+      "category": "sposi",
+      "categoryLabel": "Sposi & Eventi",
+      "badge": "Su ordinazione • Tempi su WhatsApp",
+      "price": 10.00,
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/PreOrder",
+      "fabricComposition": "<!-- TODO: inserire materiale gruccia e finitura -->",
+      "specNote": "Personalizzazione con nome, ruolo o data in vinile termoadesivo",
+      "textFieldLabel": "Nome, ruolo o data sulla gruccia",
+      "placeholderText": "Es. La Sposa / Giulia 12.06.2027",
+      "variantLabel": "Modello gruccia",
+      "hasKimonoSizeGuide": false,
+      "hasInnerDedication": false,
+      "defaultVinylName": "Oro Lucido",
+      "description": "Gruccia in legno personalizzata con nome, ruolo o data dell'evento tramite intaglio con plotter e applicazione in vinile termoadesivo.",
+      "variants": [
+        "Modello Adulto",
+        "Modello Bimbo"
+      ],
+      "gallery": [
+        {
+          "src": "/img/placeholder-product.svg",
+          "webpSrc": "",
+          "width": 1200,
+          "height": 1500,
+          "alt": "Gruccia in legno personalizzata — Foto in arrivo"
+        }
+      ],
+      "fallbackImage": "/img/placeholder-product.svg"
+    },
+    {
+      "id": "wedding-box-sposi",
+      "sku": "ML-SPO-004",
+      "slug": "wedding-box-sposi",
+      "title": "Wedding Box Personalizzata Sposi",
+      "category": "sposi",
+      "categoryLabel": "Sposi & Eventi",
+      "badge": "Su ordinazione • Tempi su WhatsApp",
+      "price": 22.00,
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/PreOrder",
+      "fabricComposition": "<!-- TODO: inserire materiale scatola rigida -->",
+      "specNote": "Scatola rigida personalizzata sul coperchio per sposi ed eventi",
+      "textFieldLabel": "Nomi, iniziali o dedica sul coperchio",
+      "placeholderText": "Es. Marco & Giulia",
+      "variantLabel": "Finitura scatola",
+      "hasKimonoSizeGuide": false,
+      "hasInnerDedication": false,
+      "defaultVinylName": "Oro Lucido",
+      "description": "Scatola rigida personalizzata sul coperchio con nomi degli sposi, iniziali o dedica realizzata in vinile termoadesivo.",
+      "variants": [
+        "Box Avorio",
+        "Box Naturale"
+      ],
+      "gallery": [
+        {
+          "src": "/img/placeholder-product.svg",
+          "webpSrc": "",
+          "width": 1200,
+          "height": 1500,
+          "alt": "Wedding Box Personalizzata Sposi — Foto in arrivo"
+        }
+      ],
+      "fallbackImage": "/img/placeholder-product.svg"
+    },
+    {
+      "id": "body-neonato-frase",
+      "sku": "ML-BIM-001",
+      "slug": "body-neonato-frase",
+      "title": "Body Neonato Personalizzato con Frase",
+      "category": "bimbi",
+      "categoryLabel": "Nascita & Bimbi",
+      "badge": "Su ordinazione • Tempi su WhatsApp",
+      "price": 12.00,
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/PreOrder",
+      "fabricComposition": "<!-- TODO: confermare composizione tessuto del body (es. 100% cotone) -->",
+      "specNote": "Taglia unica • Scritta in vinile termoadesivo",
+      "textFieldLabel": "Nome o frase sul body neonato",
+      "placeholderText": "Es. Il piccolo di casa / Leonardo",
+      "variantLabel": "Taglia",
+      "hasKimonoSizeGuide": false,
+      "hasInnerDedication": false,
+      "defaultVinylName": "Nero Opaco",
+      "description": "Body neonato taglia unica personalizzato sul fronte con nome o frase applicata con vinile termoadesivo.",
+      "variants": [
+        "Taglia Unica"
+      ],
+      "gallery": [
+        {
+          "src": "/img/placeholder-product.svg",
+          "webpSrc": "",
+          "width": 1200,
+          "height": 1500,
+          "alt": "Body Neonato Personalizzato con Frase — Foto in arrivo"
+        }
+      ],
+      "fallbackImage": "/img/placeholder-product.svg"
+    },
+    {
+      "id": "cappellino-bimbo-personalizzato",
+      "sku": "ML-BIM-002",
+      "slug": "cappellino-bimbo-personalizzato",
+      "title": "Cappellino Bimbo/a Personalizzato",
+      "category": "bimbi",
+      "categoryLabel": "Nascita & Bimbi",
+      "badge": "Su ordinazione • Tempi su WhatsApp",
+      "price": 11.00,
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/PreOrder",
+      "fabricComposition": "<!-- TODO: inserire composizione tessuto del cappellino -->",
+      "specNote": "Regolazione posteriore • Nome in vinile termoadesivo",
+      "textFieldLabel": "Nome o iniziale sul cappellino",
+      "placeholderText": "Es. Leo / Sofia",
+      "variantLabel": "Colore cappellino",
+      "hasKimonoSizeGuide": false,
+      "hasInnerDedication": false,
+      "defaultVinylName": "Bianco Puro",
+      "description": "Cappellino per bimbo o bimba con chiusura regolabile e nome personalizzato in vinile termoadesivo.",
+      "variants": [
+        "Sabbia",
+        "Rosa",
+        "Azzurro",
+        "Nero"
+      ],
+      "gallery": [
+        {
+          "src": "/img/placeholder-product.svg",
+          "webpSrc": "",
+          "width": 1200,
+          "height": 1500,
+          "alt": "Cappellino Bimbo/a Personalizzato — Foto in arrivo"
+        }
+      ],
+      "fallbackImage": "/img/placeholder-product.svg"
+    },
+    {
+      "id": "sacchetto-primo-cambio",
+      "sku": "ML-BIM-003",
+      "slug": "sacchetto-primo-cambio",
+      "title": "Sacchetto Primo Cambio Nascita",
+      "category": "bimbi",
+      "categoryLabel": "Nascita & Bimbi",
+      "badge": "Su ordinazione • Tempi su WhatsApp",
+      "price": 9.50,
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/PreOrder",
+      "fabricComposition": "<!-- TODO: inserire composizione tessuto del sacchetto -->",
+      "specNote": "Chiusura con coulisse • Nome o frase in vinile termoadesivo",
+      "textFieldLabel": "Nome o scritta sul sacchetto primo cambio",
+      "placeholderText": "Es. Matilde / Il mio primo cambio",
+      "variantLabel": "Variante tessuto",
+      "hasKimonoSizeGuide": false,
+      "hasInnerDedication": false,
+      "defaultVinylName": "Oro Lucido",
+      "description": "Sacchetto porta-cambio con coulisse personalizzato con nome o frase per nascita, ospedale o asilo.",
+      "variants": [
+        "Naturale",
+        "Bianco"
+      ],
+      "gallery": [
+        {
+          "src": "/img/placeholder-product.svg",
+          "webpSrc": "",
+          "width": 1200,
+          "height": 1500,
+          "alt": "Sacchetto Primo Cambio Nascita — Foto in arrivo"
+        }
+      ],
+      "fallbackImage": "/img/placeholder-product.svg"
+    },
+    {
+      "id": "pallina-natalizia-velluto-rosso",
+      "sku": "ML-NAT-001",
+      "slug": "pallina-natalizia-velluto-rosso",
+      "title": "Pallina Natalizia in Velluto Rosso",
+      "category": "natale",
+      "categoryLabel": "Natale & Feste",
+      "badge": "Su ordinazione • Tempi su WhatsApp",
+      "price": 8.50,
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/PreOrder",
+      "fabricComposition": "<!-- TODO: inserire composizione velluto e sfera -->",
+      "specNote": "Rivestimento in velluto rosso • Nome in vinile termoadesivo",
+      "textFieldLabel": "Nome o scritta sulla pallina natalizia",
+      "placeholderText": "Es. Leonardo / Primo Natale",
+      "variantLabel": "Dimensione sfera",
+      "hasKimonoSizeGuide": false,
+      "hasInnerDedication": false,
+      "defaultVinylName": "Oro Lucido",
+      "description": "Sfera natalizia rivestita in velluto rosso personalizzata con nome o dedica intagliata con plotter e applicata con vinile termoadesivo.",
+      "variants": [
+        "Diametro 8 cm",
+        "Diametro 10 cm"
+      ],
+      "gallery": [
+        {
+          "src": "/img/placeholder-product.svg",
+          "webpSrc": "",
+          "width": 1200,
+          "height": 1500,
+          "alt": "Pallina Natalizia in Velluto Rosso — Foto in arrivo"
+        }
+      ],
+      "fallbackImage": "/img/placeholder-product.svg"
+    }
+  ]
+}
